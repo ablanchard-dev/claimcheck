@@ -1,9 +1,9 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/claimcheck-mobile.gif">
-  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/claimcheck.gif" alt="ClaimCheck · Eight empty slots separate 170 claimed passes from 162 observed passes" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/853e09f7b20396080fbace644822a79ba9302100/assets/motion-hd/claimcheck-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/853e09f7b20396080fbace644822a79ba9302100/assets/motion-hd/claimcheck.gif" alt="ClaimCheck · Eight empty slots separate 170 claimed passes from 162 observed passes" width="100%">
 </picture>
 
-<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; Claude Code · Python 3.8+ &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/claimcheck.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/claimcheck.jpg)</sub>
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; Claude Code · Python 3.8+ &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/853e09f7b20396080fbace644822a79ba9302100/assets/motion-hd/claimcheck.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/claimcheck.jpg)</sub>
 
 [Quick start](#quick-start) &nbsp; · &nbsp; [Measured](#measured) &nbsp; · &nbsp; [Known limits](#known-limits)
 
