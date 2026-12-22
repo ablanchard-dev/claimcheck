@@ -1,14 +1,15 @@
-# claimcheck
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/claimcheck-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/claimcheck.gif" alt="ClaimCheck · Eight empty slots separate 170 claimed passes from 162 observed passes" width="100%">
+</picture>
 
-Checks what a coding agent **says it did** against what the turn actually shows it did.
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; Claude Code · Python 3.8+ &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/claimcheck.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/claimcheck.jpg)</sub>
 
-The failure this targets is not "the AI writes bad code". It is: the agent writes *"tests
-green"*, *"file created"*, *"pushed"* because that is the expected **shape** of a finished
-task — not because it looked. "GPT-5 submits a patch on 100% of runs but resolves only 44%"
-(Mehta, *Confident and Wrong: Silent Semantic Failures in Coding Agents*, arXiv 2603.25764,
-March 2026).
+[Quick start](#quick-start) &nbsp; · &nbsp; [Measured](#measured) &nbsp; · &nbsp; [Known limits](#known-limits)
 
-claimcheck runs as a Claude Code `Stop` hook. It reads the agent's final message, finds the
+A coding agent reports **170 tests passed**. The test log says **162**. ClaimCheck catches that discrepancy before the message reaches you. You can replay this example with the bundled transcript.
+
+ClaimCheck runs as a Claude Code `Stop` hook. It reads the agent's final message, finds the
 claims it recognises, and confronts each one with the tool output produced in that same turn.
 It blocks only when a claim is contradicted.
 
