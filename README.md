@@ -13,6 +13,27 @@ ClaimCheck runs as a Claude Code `Stop` hook. It reads the agent's final message
 claims it recognises, and confronts each one with the tool output produced in that same turn.
 It blocks only when a claim is contradicted.
 
+<details>
+<summary><strong>Inside the Stop hook</strong> · Diagram and example</summary>
+
+```mermaid
+flowchart TD
+A[Final message] --> B[Recognized claims]
+B --> D{Contradiction?}
+C[Same-turn tool output] --> D
+D -->|Yes| E[Block]
+D -->|No| F[Stay silent]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class D core
+```
+
+The [bundled transcript](exemple-tour.jsonl) records 162 passing tests. Try the [quick start](#quick-start) with 170, then 162. The first claim triggers a block. Silence on the second means the hook found no contradiction.
+
+**Suggested next check**  
+Try a paraphrase of the incorrect count. Record missed claims separately from false alarms so coverage stays visible.
+
+</details>
+
 ## Quick start
 
 Needs Python 3.8+ (`py` on Windows, `python3` elsewhere). No dependencies.
@@ -198,3 +219,9 @@ turn end is uninstalled the same day, and then nothing is checked at all.
 ## License
 
 GPL-3.0. See `LICENSE`.
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profile](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [DrDXT](https://github.com/ablanchard-dev/drdxt#readme) &nbsp; · &nbsp; [Lumenia](https://github.com/ablanchard-dev/lumenia#readme) &nbsp; / &nbsp; [All repositories](https://github.com/ablanchard-dev?tab=repositories)
